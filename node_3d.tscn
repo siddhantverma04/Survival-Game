@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://db3rgw4dbtnou"]
+
+[sub_resource type="GDScript" id="GDScript_4xowi"]
+script/source = "extends Node3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	print(\"hi\")
+	print(\"my name is siddhant verma!\")
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="Node3D" type="Node3D" unique_id=1012715876]
+transform = Transform3D(0.7824234, -0.084350914, -0.61700773, 0.1738922, 0.9809667, 0.086404, 0.59797585, -0.1748973, 0.7821993, 0, 0, 0)
+script = SubResource("GDScript_4xowi")
