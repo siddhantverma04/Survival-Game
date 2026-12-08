@@ -14,6 +14,6 @@ func _process(delta: float) -> void:
 	pass
 "
 
-[node name="Node3D" type="Node3D" unique_id=1012715876]
-transform = Transform3D(0.7824234, -0.084350914, -0.61700773, 0.1738922, 0.9809667, 0.086404, 0.59797585, -0.1748973, 0.7821993, 0, 0, 0)
+[node name="Main" type="Node3D" unique_id=1012715876]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, 0, 0)
 script = SubResource("GDScript_4xowi")
