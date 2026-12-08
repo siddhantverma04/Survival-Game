@@ -14,9 +14,30 @@ func _process(delta: float) -> void:
 	pass
 "
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4xowi"]
+sky_top_color = Color(0, 0.4787194, 0.7102894, 1)
+sky_horizon_color = Color(0.6492997, 0.83812404, 0.86825544, 1)
+ground_bottom_color = Color(0.13523877, 0.41181684, 0.30077228, 1)
+ground_horizon_color = Color(0.6492997, 0.83812404, 0.86825544, 1)
+
+[sub_resource type="Sky" id="Sky_a202f"]
+sky_material = SubResource("ProceduralSkyMaterial_4xowi")
+
+[sub_resource type="Environment" id="Environment_noarx"]
+background_mode = 2
+sky = SubResource("Sky_a202f")
+glow_enabled = true
+
 [node name="Main" type="Node3D" unique_id=1012715876]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, 0, 0)
 script = SubResource("GDScript_4xowi")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=593455359]
+environment = SubResource("Environment_noarx")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1763634419]
+transform = Transform3D(0.73392326, -0.61551386, 0.28722733, 0.016943416, 0.43932918, 0.8981665, -0.6790213, -0.6543186, 0.3328627, 0, 21.000002, 0)
+shadow_enabled = true
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=867686966]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -50,3 +71,6 @@ size = Vector3(5, 6, 2)
 [node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1321235035]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9073489e-06, 0.49999958, 0)
 size = Vector3(16, 1, 16)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1026090336]
+transform = Transform3D(-0.6422409, -0.3059718, 0.70278597, 0, 0.9168732, 0.39917892, -0.7665029, 0.25636896, -0.58885336, 18.000002, 26.000004, -14)
